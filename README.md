@@ -7,7 +7,7 @@ All queries use a small table of fictional crypto trades (prices in USD).
 
 | File | Topics |
 |---|---|
-| `00-setup.sql` | creates the `estudos` database and the `operacoes` table |
+| `00-setup.sql` | creates the `estudos` (studies) database and the `operacoes` (trades) table |
 | `01-select-where.sql` | SELECT, WHERE, AND / OR, date filters, calculated columns |
 | `02-order-limit-distinct.sql` | ORDER BY, LIMIT, DISTINCT |
 | `03-aggregation.sql` | COUNT, SUM, AVG, MIN, MAX, weighted average |
